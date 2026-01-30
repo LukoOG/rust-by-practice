@@ -11,11 +11,11 @@
 // Remove something to make it work
 fn main() {
     let x: i32 = 5;
-    let mut y: u32 = 5;
+    let mut y = 5;
 
     y = x;
     
-    let z = 10; // Type of z ? 
+    let z = 10; // Type of z ? i32
 
     println!("Success!");
 }
@@ -26,7 +26,7 @@ fn main() {
 
 // Fill the blank
 fn main() {
-    let v: u16 = 38_u8 as __;
+    let v: u16 = 38_u8 as u16;
 
     println!("Success!");
 }
@@ -41,7 +41,7 @@ fn main() {
 // Modify `assert_eq!` to make it work
 fn main() {
     let x = 5;
-    assert_eq!("u32".to_string(), type_of(&x));
+    assert_eq!("i32".to_string(), type_of(&x));
 
     println!("Success!");
 }
@@ -57,8 +57,10 @@ fn type_of<T>(_: &T) -> String {
 
 // Fill the blanks to make it work
 fn main() {
-    assert_eq!(i8::MAX, __); 
-    assert_eq!(u8::MAX, __); 
+    //assert_eq!(i8::MAX, 2_i16.pow(8)-1); 
+    //assert_eq!(u8::MAX, 2_u16.pow(8)-1); 
+    assert_eq!(i8::MAX, 127_i8); 
+    assert_eq!(u8::MAX, 255_u8); 
 
     println!("Success!");
 }
