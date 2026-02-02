@@ -68,7 +68,7 @@ fn main() {
 fn main() {
     let _v: () = ();
 
-    let v = (2, 3);
+    let v = ();
     assert_eq!(v, implicitly_ret_unit());
 
     println!("Success!");
@@ -91,7 +91,7 @@ fn explicitly_ret_unit() -> () {
 use std::mem::size_of_val;
 fn main() {
     let unit: () = ();
-    assert!(size_of_val(&unit) == 4);
+    assert!(size_of_val(&unit) == 0);
 
     println!("Success!");
 }
